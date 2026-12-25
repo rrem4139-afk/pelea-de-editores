@@ -1,0 +1,2 @@
+# pelea-de-editores
+nose
